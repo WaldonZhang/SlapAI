@@ -35,7 +35,7 @@ $ErrorActionPreference='Stop'; $z=Join-Path $env:TEMP ('SlapAI-'+[guid]::NewGuid
 
 ## 其他下载与问题
 
-- [所有下载、历史 Mac 版和校验文件](https://github.com/WaldonZhang/SlapAI/releases/tag/v0.1.0)。GitHub 自动生成的 Source code 不含完整源码，请使用发布附件 `SlapAI-Source-0.1.0.zip`。
+- [所有下载、历史 Mac 版和校验文件](https://github.com/WaldonZhang/SlapAI/releases/tag/v0.1.0)。GitHub 自动生成的 Source code 不含完整源码，请使用发布附件 `SlapAI-Source-0.1.0-MIT.zip`。
 - [隐私说明](PRIVACY.md) · [贡献指南](CONTRIBUTING.md) · [安全问题](SECURITY.md) · [更新记录](CHANGELOG.md)
 - 要移除 SlapAI，请先从托盘退出，再检查并移除 SlapAI 写入的宿主 Hook，保留其他配置；目前没有经过验收的一键彻底卸载流程。
 - WorkBuddy、豆包等尚未确认公开 Hook 接口，不会自动连接。浏览器扩展与桌面角色的状态暂不同步。
